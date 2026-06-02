@@ -1,0 +1,419 @@
+{
+  "events": [
+    {
+      "event_id": "chinatown_act2_climax",
+      "time": "白天",
+      "place": "圣莫尼卡——高级平房（平房门厅 / 客厅）",
+      "beats": [
+        {
+          "beat_id": "b01",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "吉提斯的汽车飞速开进车道。别克车“吱”的一声急刹车停定。吉提斯跳下车。吉提斯“砰”地撞上车门，蹿上台阶。他用手拧门把手，发现门是锁着的，于是“砰砰”地敲门。",
+            "dialogue": "",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "卡恩",
+            "behavior": "卡恩，伊夫林的华人男仆，听到敲门声，朝门口走去。",
+            "dialogue": "",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯的汽车飞速开进车道。\n别克车“吱”的一声急刹车停定。吉提斯跳下车。\n吉提斯“砰”地撞上车门，蹿上台阶。\n他用手拧门把手，发现门是锁着的，于是“砰砰”地敲门。\n卡恩，伊夫林的华人男仆，听到敲门声，朝门口走去。"
+        },
+        {
+          "beat_id": "b02",
+          "action": {
+            "character": "卡恩",
+            "behavior": "卡恩打开门，发现吉提斯站在台阶上。",
+            "dialogue": "你等等。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "吉提斯把卡恩推到一旁，挤进屋内。",
+            "dialogue": "你等等。（粤语）躝开，扑街！（翻译：滚开，混蛋！）",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "卡恩打开门，发现吉提斯站在台阶上。\n卡恩\n你等等。\n吉提斯\n你等等。（粤语）躝开，扑街！（翻译：滚开，混蛋！）\n吉提斯把卡恩推到一旁，挤进屋内。"
+        },
+        {
+          "beat_id": "b03",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "吉提斯抬眼看见伊夫林出现在卡恩身后的楼梯上，边往下走，边紧张地调整她的项链。伊夫林冲卡恩一笑好让他放心，并示意他离开。伊夫林转向吉提斯。",
+            "dialogue": "没关系的，卡恩。你好吗？我一直在给你打电话。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "吉提斯转身向客厅走去。",
+            "dialogue": "……是吗？",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯抬眼看见伊夫林出现在卡恩身后的楼梯上，边往下走，边紧张地调整她的项链。\n伊夫林冲卡恩一笑好让他放心，并示意他离开。\n伊夫林\n没关系的，卡恩。\n伊夫林\n你好吗？我一直在给你打电话。\n吉提斯转身向客厅走去。\n吉提斯\n……是吗？"
+        },
+        {
+          "beat_id": "b04",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "伊夫林跟着，试图解读他的脸色。",
+            "dialogue": "你睡觉没有？你吃午饭没有？卡恩可以给你弄点吃的。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "当然。那个姑娘在哪儿？",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "伊夫林跟着，试图解读他的脸色。\n伊夫林\n你睡觉没有？\n吉提斯\n当然。\n伊夫林\n你吃午饭没有？卡恩可以给你弄点吃的。\n吉提斯\n那个姑娘在哪儿？"
+        },
+        {
+          "beat_id": "b05",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "我要见她。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "在楼上，为什么？……她这会儿正在洗澡。你为什么要见她？",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "伊夫林\n在楼上，为什么？\n吉提斯\n我要见她。\n伊夫林\n……她这会儿正在洗澡。你为什么要见她？"
+        },
+        {
+          "beat_id": "b06",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "吉提斯环顾房间，看见收拾了一半的行李。",
+            "dialogue": "你要出远门？",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "对，我们要去赶五点半的火车。",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯环顾房间，看见收拾了一半的行李。\n吉提斯\n你要出远门？\n伊夫林\n对，我们要去赶五点半的火车。"
+        },
+        {
+          "beat_id": "b07",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "吉提斯拿起电话。",
+            "dialogue": "J.J.吉提斯，找埃斯科巴中尉。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "杰克……？喂，这是怎么回事儿？出什么事儿了？我说过我们要赶五点半的火车……",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯拿起电话。\n伊夫林\n杰克……？\n吉提斯\nJ.J.吉提斯，找埃斯科巴中尉。\n伊夫林\n喂，这是怎么回事儿？出什么事儿了？我说过我们要赶五点半的火车……"
+        },
+        {
+          "beat_id": "b08",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "那你肯定要误火车了。（对着电话）卢，请到峡谷大道1972号来见我……越快越好。（把帽子扔在桌上）你认识什么好的刑事律师吗？",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "你为什么要这么干？不。",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯\n那你肯定要误火车了。（对着电话）卢，请到峡谷大道1972号来见我……越快越好。\n伊夫林\n你为什么要这么干？\n吉提斯\n（把帽子扔在桌上）你认识什么好的刑事律师吗？\n伊夫林\n不。"
+        },
+        {
+          "beat_id": "b09",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "吉提斯平静地从口袋内掏出一个打火机，坐下，并点燃了一支香烟。",
+            "dialogue": "（拿出一个银质烟盒）不要担心，我可以给你推荐两个。他们收费都很高，不过你能付得起。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "你能不能告诉我这都是怎么回事儿？",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯\n（拿出一个银质烟盒）不要担心，我可以给你推荐两个。他们收费都很高，不过你能付得起。\n吉提斯平静地从口袋内掏出一个打火机，坐下，并点燃了一支香烟。\n伊夫林\n你能不能告诉我这都是怎么回事儿？"
+        },
+        {
+          "beat_id": "b10",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "吉提斯潇洒地将打火机塞回口袋内，并以同样动作掏出一个手绢包裹的东西。他把它放在桌上，小心翼翼地将手绢的四个角展开，露出一副眼镜。",
+            "dialogue": "这是我在你后院的鱼池里找到的。这是你丈夫的，对不对……对不对？",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "我不知道。对，也许吧。",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯潇洒地将打火机塞回口袋内，并以同样动作掏出一个手绢包裹的东西。他把它放在桌上，小心翼翼地将手绢的四个角展开，露出一副眼镜。\n吉提斯\n这是我在你后院的鱼池里找到的。这是你丈夫的，对不对……对不对？\n伊夫林\n我不知道。对，也许吧。"
+        },
+        {
+          "beat_id": "b11",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "（从座位上跳起）对，肯定是他的。他就是在那儿淹死的。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "什么？！",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯\n（从座位上跳起）对，肯定是他的。他就是在那儿淹死的。\n伊夫林\n什么？！"
+        },
+        {
+          "beat_id": "b12",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "现在你已经来不及为真相感到震惊了。验尸报告证明他被害的时候，肺部里面有海水。你不要以为我是在跟你开玩笑。现在我想知道实情，而且我还要知道为什么。我想在埃斯科巴赶来之前就知道这一切，因为我不想丢掉我的执照。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "我不知道你在说些什么？！这是最最疯狂、最不可理喻的事情……",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯\n现在你已经来不及为真相感到震惊了。验尸报告证明他被害的时候，肺部里面有海水。你不要以为我是在跟你开玩笑。现在我想知道实情，而且我还要知道为什么。我想在埃斯科巴赶来之前就知道这一切，因为我不想丢掉我的执照。\n伊夫林\n我不知道你在说些什么？！这是最最疯狂、最不可理喻的事情……"
+        },
+        {
+          "beat_id": "b13",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "吉提斯伸出双手，抓住她，用手指头紧紧地扣住她，令她因疼痛而缩成一团。随后他松开双手。",
+            "dialogue": "住口！我也不再为难你了。你当时妒火中烧，你们打了起来，他摔倒了，碰着了脑袋……这只是一个意外……不过他的女孩是目击证人。所以，你不得不堵住她的嘴。你没有胆量伤害她，不过你有足够的钱堵住她的嘴。是不是？",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "不是！",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯\n住口！\n吉提斯伸出双手，抓住她，用手指头紧紧地扣住她，令她因疼痛而缩成一团。随后他松开双手。\n吉提斯\n我也不再为难你了。你当时妒火中烧，你们打了起来，他摔倒了，碰着了脑袋……这只是一个意外……不过他的女孩是目击证人。所以，你不得不堵住她的嘴。你没有胆量伤害她，不过你有足够的钱堵住她的嘴。是不是？\n伊夫林\n不是！"
+        },
+        {
+          "beat_id": "b14",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "她是谁？你别再跟我胡扯说她是你的什么妹妹，因为你根本就没有妹妹。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "我告诉你……我把实情全告诉你。",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯\n她是谁？你别再跟我胡扯说她是你的什么妹妹，因为你根本就没有妹妹。\n伊夫林\n我告诉你……我把实情全告诉你。"
+        },
+        {
+          "beat_id": "b15",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "好。她叫什么名字？她姓什么？",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "……凯瑟琳。她是我女儿。",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯\n好。她叫什么名字？\n伊夫林\n……凯瑟琳。\n吉提斯\n她姓什么？\n伊夫林\n她是我女儿。"
+        },
+        {
+          "beat_id": "b16",
+          "action": {
+            "character": "吉提斯",
+            "behavior": "吉提斯抡开巴掌，一记耳光打得她满脸绯红。吉提斯又打了她一记耳光。吉提斯又打了她一记耳光。更加沉重的一记耳光。吉提斯反手一记耳光，抓住她，把她扔到沙发上。",
+            "dialogue": "我要你说真话。我说要你讲真话。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "伊夫林",
+            "behavior": "她被动地站着，准备迎接第二记耳光。",
+            "dialogue": "她是我妹妹…………她是我女儿…………是我妹妹…………是我妹妹，是我女儿……她是我妹妹，也是我女儿。",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "吉提斯抡开巴掌，一记耳光打得她满脸绯红。\n吉提斯\n我要你说真话。\n她被动地站着，准备迎接第二记耳光。\n伊夫林\n她是我妹妹……\n吉提斯又打了她一记耳光。\n伊夫林\n……她是我女儿……\n吉提斯又打了她一记耳光。\n伊夫林\n……是我妹妹……\n更加沉重的一记耳光。\n伊夫林\n……是我妹妹，是我女儿……\n吉提斯反手一记耳光，抓住她，把她扔到沙发上。\n吉提斯\n我说要你讲真话。\n伊夫林\n她是我妹妹，也是我女儿。"
+        },
+        {
+          "beat_id": "b17",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "（急匆匆地对卡恩）卡恩，快，快回去。看在上帝的份上，千万别让她下楼。快回去。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "卡恩",
+            "behavior": "卡恩狠狠地瞪了吉提斯一眼，然后回到楼上。",
+            "dialogue": "",
+            "psychology": "",
+            "external_response": "卡恩突然噔噔噔地跑下楼梯。"
+          },
+          "source_text": "卡恩突然噔噔噔地跑下楼梯。\n伊夫林\n（急匆匆地对卡恩）卡恩，快，快回去。看在上帝的份上，千万别让她下楼。快回去。\n卡恩狠狠地瞪了吉提斯一眼，然后回到楼上。"
+        },
+        {
+          "beat_id": "b18",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "伊夫林把头埋在膝盖上，抽泣起来。",
+            "dialogue": "……我父亲和我……明白吗？要不就是对你的打击太沉重了？",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "（柔声地）是他强奸了你？",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "伊夫林\n……我父亲和我……明白吗？要不就是对你的打击太沉重了？\n伊夫林把头埋在膝盖上，抽泣起来。\n吉提斯\n（柔声地）是他强奸了你？"
+        },
+        {
+          "beat_id": "b19",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "伊夫林摇摇头表示“不”。",
+            "dialogue": "",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "那到底是怎么回事儿？",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "伊夫林摇摇头表示“不”。\n吉提斯\n那到底是怎么回事儿？"
+        },
+        {
+          "beat_id": "b20",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "我逃走了……（点头称“是”）霍利斯来了，是他一直照顾我。我不能见孩子……我才十五岁。我想见她，但我不能。然后……（恳求地看着吉提斯）现在我要跟她在一起。我要好好照顾她。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "……到了墨西哥……你现在打算把她带到哪儿？",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "伊夫林\n我逃走了……\n吉提斯\n……到了墨西哥……\n伊夫林\n（点头称“是”）霍利斯来了，是他一直照顾我。我不能见孩子……我才十五岁。我想见她，但我不能。然后……\n伊夫林\n（恳求地看着吉提斯）现在我要跟她在一起。我要好好照顾她。\n吉提斯\n你现在打算把她带到哪儿？"
+        },
+        {
+          "beat_id": "b21",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "",
+            "dialogue": "回到墨西哥。那……那坐飞机行吗？",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "那，你不能坐火车走。埃斯科巴会到处搜寻你的。不行，那会更糟。你最好是就这样离开这儿，把所有东西都留在这儿。（灵机一动）卡恩住在哪儿？搞清楚他的准确地址。",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "伊夫林\n回到墨西哥。\n吉提斯\n那，你不能坐火车走。埃斯科巴会到处搜寻你的。\n伊夫林\n那……那坐飞机行吗？\n吉提斯\n不行，那会更糟。你最好是就这样离开这儿，把所有东西都留在这儿。（灵机一动）卡恩住在哪儿？搞清楚他的准确地址。\n伊夫林\n好……"
+        },
+        {
+          "beat_id": "b22",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "在吉提斯凝神查看眼镜时，她走上楼去。",
+            "dialogue": "那不是霍利斯的眼镜。他不戴双光眼镜。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "吉提斯小心翼翼地将双光眼镜塞进他的马甲口袋内。",
+            "dialogue": "你怎么知道？",
+            "psychology": "",
+            "external_response": "灯光反射在桌上的眼镜上，引起了伊夫林的注意。"
+          },
+          "source_text": "灯光反射在桌上的眼镜上，引起了伊夫林的注意。\n伊夫林\n那不是霍利斯的眼镜。\n吉提斯\n你怎么知道？\n伊夫林\n他不戴双光眼镜。\n在吉提斯凝神查看眼镜时，她走上楼去。\n吉提斯小心翼翼地将双光眼镜塞进他的马甲口袋内。"
+        },
+        {
+          "beat_id": "b23",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "吉提斯抬眼看见伊夫林站在楼梯上，一手搂着一个羞涩的少女。",
+            "dialogue": "凯瑟琳，快向吉提斯先生问好。",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "凯瑟琳",
+            "behavior": "",
+            "dialogue": "您好。",
+            "psychology": "",
+            "external_response": "吉提斯回应：你好。"
+          },
+          "source_text": "吉提斯抬眼看见伊夫林站在楼梯上，一手搂着一个羞涩的少女。\n伊夫林\n凯瑟琳，快向吉提斯先生问好。\n凯瑟琳\n您好。\n吉提斯\n你好。"
+        },
+        {
+          "beat_id": "b24",
+          "action": {
+            "character": "伊夫林",
+            "behavior": "伊夫林看了一眼女儿，示意她尽管放心，然后打发她上楼去了。",
+            "dialogue": "（对吉提斯）他住在阿拉米达街1712号。你知道那是哪儿吗？",
+            "psychology": ""
+          },
+          "reaction": {
+            "character": "吉提斯",
+            "behavior": "",
+            "dialogue": "当然……",
+            "psychology": "",
+            "external_response": ""
+          },
+          "source_text": "伊夫林看了一眼女儿，示意她尽管放心，然后打发她上楼去了。\n伊夫林\n（对吉提斯）他住在阿拉米达街1712号。你知道那是哪儿吗？\n吉提斯\n当然……"
+        }
+      ]
+    }
+  ]
+}

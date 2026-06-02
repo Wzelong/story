@@ -1,0 +1,5 @@
+{
+  "env": {
+    "MDB_MCP_CONNECTION_STRING": "mongodb+srv://<user>:<password>@<cluster>.mongodb.net/"
+  }
+}
